@@ -1,0 +1,228 @@
+{
+  "vehicles": [
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "AAA 111",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-06-24T06:05:00.000Z",
+        "2026-06-24T06:30:00.000Z",
+        "2026-06-24T07:10:00.000Z",
+        "2026-06-24T08:05:00.000Z",
+        "2026-06-24T08:45:00.000Z",
+        "2026-06-24T09:20:00.000Z",
+        "2026-06-25T06:10:00.000Z",
+        "2026-06-25T06:40:00.000Z",
+        "2026-06-25T07:15:00.000Z",
+        "2026-06-25T08:10:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "BBB 222",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-06-24T10:00:00.000Z",
+        "2026-06-24T10:30:00.000Z",
+        "2026-06-24T11:00:00.000Z",
+        "2026-06-24T11:30:00.000Z",
+        "2026-06-24T12:00:00.000Z",
+        "2026-06-24T12:30:00.000Z",
+        "2026-06-25T13:05:00.000Z",
+        "2026-06-25T13:40:00.000Z",
+        "2026-06-25T14:10:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "ABC 123",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2013-06-26T06:30:17.250Z",
+        "2026-06-26T06:30:17.250Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Motorbike",
+        "registrationNumber": "DEF 456",
+        "isTollFreeVehicle": true
+      },
+      "dates": [
+        "2013-06-26T06:30:17.250Z",
+        "2026-06-26T06:30:17.250Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Diplomat",
+        "registrationNumber": "GHI 789",
+        "isTollFreeVehicle": true
+      },
+      "dates": [
+        "2013-06-26T06:30:17.250Z",
+        "2026-06-26T06:30:17.250Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Emergency",
+        "registrationNumber": "JKL 012",
+        "isTollFreeVehicle": true
+      },
+      "dates": [
+        "2013-06-26T06:30:17.250Z",
+        "2026-06-26T06:30:17.250Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Foreign",
+        "registrationNumber": "AB 12345",
+        "isTollFreeVehicle": true
+      },
+      "dates": [
+        "2013-06-26T06:30:17.250Z",
+        "2026-06-26T06:30:17.250Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Tractor",
+        "registrationNumber": "MNO 345",
+        "isTollFreeVehicle": true
+      },
+      "dates": [
+        "2013-06-26T06:30:17.250Z",
+        "2026-06-26T06:30:17.250Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "PQR 678",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2013-06-26T06:10:00.000Z",
+        "2013-06-26T06:45:00.000Z",
+        "2013-06-26T07:15:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "STU 901",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2013-07-03T07:05:00.000Z",
+        "2013-07-03T07:55:00.000Z",
+        "2013-07-03T08:10:00.000Z",
+        "2013-07-03T08:35:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "VWX 234",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-06-26T06:00:00.000Z",
+        "2026-06-26T06:50:00.000Z",
+        "2026-06-26T07:20:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "YZA 567",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-06-26T14:10:00.000Z",
+        "2026-06-26T14:45:00.000Z",
+        "2026-06-26T15:05:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "BCD 890",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2013-08-19T08:15:00.000Z",
+        "2013-08-19T08:45:00.000Z",
+        "2013-08-19T09:10:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "EFG 123",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-05-05T16:00:00.000Z",
+        "2026-05-05T16:30:00.000Z",
+        "2026-05-05T17:05:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "HIJ 456",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2013-09-18T06:20:00.000Z",
+        "2013-09-18T06:55:00.000Z",
+        "2013-09-18T07:30:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "KLM 789",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-06-27T09:00:00.000Z",
+        "2026-06-27T09:40:00.000Z",
+        "2026-06-27T10:15:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "NOP 012",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-06-28T10:00:00.000Z",
+        "2026-06-28T10:30:00.000Z",
+        "2026-06-28T11:15:00.000Z"
+      ]
+    },
+    {
+      "vehicle": {
+        "vehicleType": "Car",
+        "registrationNumber": "QRS 345",
+        "isTollFreeVehicle": false
+      },
+      "dates": [
+        "2026-06-29T14:00:00.000Z",
+        "2026-06-29T14:45:00.000Z",
+        "2026-06-29T15:30:00.000Z"
+      ]
+    }
+  ]
+}

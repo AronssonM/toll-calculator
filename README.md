@@ -31,3 +31,7 @@ You can make any modifications or suggestions for modifications that you see fit
 ## Help I dont know C# or Java
 No worries! We accept submissions in other languages as well, why not try it in Go or nodejs.
 
+## Instructions for running the code
+In order for the logging to work on the server/machine this application will be run a eventviewer log needs to be added using the following command in windows powershell: 
+New-EventLog -LogName "TollFeeLogger" -Source "Application"
+When testing in localhost add /swagger to the url to get an interface to test the endpoints. The TestInput folder includes some amount of test data that can be submitted in swagger to test output.
